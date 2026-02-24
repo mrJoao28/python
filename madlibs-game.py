@@ -7,8 +7,8 @@ adjective1 = str(input("Type a adjective: "))
 verb1 = str(input("Type a verb: "))
 
 adjective2 = str(input("Type a adjective: "))
-
-verb2 = str(input("Type a verb: "))
+   
+verb2 =  str(input("Type a verb: "))
 
 adjective3 = str(input("Type a adjective: "))
 
